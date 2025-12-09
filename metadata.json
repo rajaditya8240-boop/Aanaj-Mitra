@@ -1,0 +1,9 @@
+{
+  "name": "Aanaj Mitra: Smart Crop Planner",
+  "description": "An intelligent web application for seasonal crop planning, weather forecasting, AI-powered pest detection, and market trend analysis to empower farmers.",
+  "requestFramePermissions": [
+    "microphone",
+    "geolocation",
+    "camera"
+  ]
+}
